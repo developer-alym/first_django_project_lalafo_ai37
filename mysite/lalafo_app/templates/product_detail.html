@@ -1,0 +1,29 @@
+
+
+
+<p>Category: {{products.category}}</p>
+<p>Name: {{products.product_name}}</p>
+<p>Owner: {{products.owner}}</p>
+<p>Phone number: {{products.phone_number}}</p>
+<p>Price: {{products.price}} сом</p>
+<p>Description: {{products.description}}</p>
+<p>Address: {{products.address}}</p>
+<p><img src="{{products.product_image.url}}"></p>
+
+
+<button><a href="{% url 'product_list' %}">Back</a></button>
+
+
+<button><a href="{% url 'product_update' products.pk %}">Update</a></button>
+<button><a href="{% url 'product_delete' products.pk %}">Delete</a></button>
+
+
+
+
+
+
+
+
+
+
+

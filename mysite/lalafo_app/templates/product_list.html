@@ -1,0 +1,25 @@
+{% for i in products %}
+
+
+<p>Category: {{i.category}}</p>
+<p><a href="{% url 'product_detail' i.pk %}">Name: {{i.product_name}}</a></p>
+<p>Owner: {{i.owner}}</p>
+<p>Price: {{i.price}} сом</p>
+<p><img src="{{products.product_image.url}}"></p>
+
+
+{%endfor%}
+
+
+<button><a href="{% url 'product_create' %}">Create</a></button>
+
+
+
+
+
+
+
+
+
+
+
